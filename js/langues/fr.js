@@ -18,6 +18,7 @@ export const TEXTES = Object.freeze({
     CHOISIR_REPONSE: "⚠️ Choisis une réponse avant de valider.",
     BONNE_REPONSE: "✅ Bonne réponse !",
     MAUVAISE_REPONSE: "❌ Mauvaise réponse.",
+    LE_SAVAIS_TU: "💡 Le savais-tu ?",
 
     NOUVEAU_NIVEAU: "Nouveau niveau !",
     FELICITATIONS: "Félicitations !",
