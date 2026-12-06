@@ -117,8 +117,9 @@ export function afficherProgression(index, total) {
  * @param {string} titre      première ligne (bonne ou mauvaise réponse)
  * @param {string} texte      explication, peut être vide
  * @param {"bon"|"mauvais"} type
+ * @param {string} [savaisTu] anecdote « Le savais-tu ? », facultative
  */
-export function afficherFeedback(titre, texte, type) {
+export function afficherFeedback(titre, texte, type, savaisTu = "") {
     const { feedback } = elements;
     feedback.replaceChildren();
 
@@ -131,6 +132,15 @@ export function afficherFeedback(titre, texte, type) {
         const ligneTexte = document.createElement("p");
         ligneTexte.textContent = texte;
         feedback.appendChild(ligneTexte);
+    }
+
+    if (savaisTu) {
+        const bloc = document.createElement("p");
+        bloc.classList.add("feedback-savais");
+        const libelle = document.createElement("strong");
+        libelle.textContent = `${TEXTES.LE_SAVAIS_TU} `;
+        bloc.append(libelle, savaisTu);
+        feedback.appendChild(bloc);
     }
 
     feedback.className = `feedback ${type === "bon" ? "feedback-bon" : "feedback-mauvais"}`;

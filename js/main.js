@@ -65,7 +65,8 @@ function valider() {
     afficherFeedback(
         bonne ? TEXTES.BONNE_REPONSE : TEXTES.MAUVAISE_REPONSE,
         r.question.commentaire,
-        bonne ? "bon" : "mauvais"
+        bonne ? "bon" : "mauvais",
+        r.question.savaisTu
     );
     afficherScore(etat.score);
     afficherCauris(etat.cauris);

@@ -1,3 +1,14 @@
+# QuizGN – Version 3.1.1 « Questionnaire de test »
+
+Livrée le 6 décembre 2026, pour le groupe de testeurs.
+
+- Les 7 anciennes questions sont remplacées par les 19 questions du fichier « Bank_de_test.xlsx » (niveau Curieux, banque V3).
+- Après chaque réponse, l'anecdote « 💡 Le savais-tu ? » s'affiche sous le commentaire.
+- Avec 19 questions, tous les niveaux sont maintenant atteignables dans une partie (Sage de la Cité à 10 bonnes réponses).
+- Vérifications : `node --check` sans erreur, 15 tests sur 15, partie complète 19/19 et défaite jouées dans un navigateur, aucune erreur dans la console.
+
+---
+
 # QuizGN – Sprint 3.1 « Fondations »
 
 Version 3.1.0 · livrée le 6 décembre 2026 · base : dépôt `fadzion2024/quizGn` (21 septembre 2026)
