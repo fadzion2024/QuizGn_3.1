@@ -1,0 +1,36 @@
+// =====================================
+// langues/fr.js
+// Rôle : tous les textes affichés par l'interface, en français.
+// Exporte : TEXTES
+// Pour l'anglais (sprint 3.6), on créera langues/en.js avec les mêmes clés.
+// =====================================
+
+export const TEXTES = Object.freeze({
+
+    BOUTON_VALIDER: "Valider",
+    BOUTON_SUIVANT: "Question suivante →",
+    BOUTON_REJOUER: "🔄 Rejouer",
+    BOUTON_REESSAYER: "🔄 Réessayer",
+    BOUTON_CONTINUER: "Continuer l'aventure",
+
+    numeroQuestion: (numero, total) => `Question ${numero} / ${total}`,
+
+    CHOISIR_REPONSE: "⚠️ Choisis une réponse avant de valider.",
+    BONNE_REPONSE: "✅ Bonne réponse !",
+    MAUVAISE_REPONSE: "❌ Mauvaise réponse.",
+
+    NOUVEAU_NIVEAU: "Nouveau niveau !",
+    FELICITATIONS: "Félicitations !",
+
+    VICTOIRE_TITRE: "Félicitations !",
+    VICTOIRE_TEXTE: "Tu as terminé cette aventure.",
+    VICTOIRE_MESSAGE: "Merci d'avoir joué à QuizGN 🇬🇳.",
+
+    DEFAITE_TITRE: "Oups…",
+    DEFAITE_TEXTE: "Tu as perdu tous tes cauris.",
+    DEFAITE_MESSAGE: "L'aventure s'arrête ici… pour cette fois.",
+
+    LIBELLE_SCORE: "Score",
+    LIBELLE_NIVEAU: "Niveau",
+    ALT_CAURI: "Cauri"
+});

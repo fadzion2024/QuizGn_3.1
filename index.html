@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizGn Guinée culture</title>
+    <!-- Ordre de chargement : reset, variables, structure, composants, page -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/component.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <img src="assets/images/logo.jpeg" alt="logo QuizGN">
+    </header>
+    
+    <main>
+
+        <!-- PAGE D'ACCUEIL -->
+        <section id="accueil">
+    
+            <h1 class="title">QuizGN</h1>
+    
+            <p class="subtitle">Deviens Sage de la Cité</p>
+    
+            <button id="btnCommencer" class="btn" type="button">
+                Commencer l'aventure
+            </button>
+    
+        </section>
+    
+    
+        <!-- PAGE QUIZ -->
+        <section id="quiz" class="cache">
+            <div id="zoneCauris" aria-label="Cauris restants"></div>
+            <div id="zoneScore">
+
+                ⭐ Score : <span id="scoreActuel">0</span>
+            
+            </div>
+            <div id="zoneNiveau">
+
+                🌱 <span id="niveauActuel">Curieux</span>
+
+            </div>
+            <div class="progression">
+
+                <div id="barreProgression"></div>
+
+            </div>
+
+            <p id="pourcentageProgression">0 %</p>
+
+            <h2 id="numeroQuestion"></h2>
+        
+            <h3 id="texteQuestion"></h3>
+        
+            <div id="listeChoix">
+        
+            </div>
+            <div id="feedback" class="feedback cache" role="status" aria-live="polite"></div>
+
+            <button id="btnValider" class="btn" type="button">
+                Valider
+            </button>
+
+            <div id="ecranFin" class="cache"></div>
+
+        </section>
+    
+    </main>
+    
+    <footer>
+        <p>© 2026 QuizGN - Tous droits réservés - voz prestations</p>
+    </footer>
+</body>
+</html>
