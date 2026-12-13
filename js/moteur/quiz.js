@@ -10,10 +10,14 @@ import { CONFIG } from "../config.js";
 import { melanger } from "./melange.js";
 import { niveauPourScore } from "./progression.js";
 
-/** Remet l'état à zéro et prépare une nouvelle partie. */
+/**
+ * Remet l'état à zéro et prépare une nouvelle partie.
+ * @param {object[]} questions
+ * @param {(() => number) | null} aleatoire  null = garder l'ordre reçu
+ */
 export function demarrerPartie(etat, questions, aleatoire = Math.random) {
     etat.phase = "question";
-    etat.questions = melanger(questions, aleatoire);
+    etat.questions = aleatoire === null ? [...questions] : melanger(questions, aleatoire);
     etat.index = 0;
     etat.reponseChoisie = null;
     etat.score = 0;

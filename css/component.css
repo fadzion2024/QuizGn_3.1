@@ -417,3 +417,74 @@
 #listeChoix .btn:disabled {
     cursor: default;
 }
+
+/* Anecdote « Le savais-tu ? » sous la correction */
+.feedback-savais {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+}
+
+/* =====================================
+   AJOUTS SPRINT 3.2
+===================================== */
+
+/* Bandeau « Version de test » en haut de page */
+.bandeau-test {
+    background-color: #fff4d6;
+    color: #6b4a00;
+    text-align: center;
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+/* Message de chargement ou d'erreur sur l'accueil */
+.message-accueil {
+    margin-top: 16px;
+    font-size: 15px;
+    color: #555;
+}
+
+.message-accueil.message-erreur {
+    color: #b3261e;
+}
+
+#btnCommencer:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Bouton pour couper le son */
+.btn-son {
+    float: right;
+    background: none;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Lien « Signaler une erreur » sous la correction */
+.lien-signaler {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: underline;
+}
+
+/* Correction visible sur les boutons de réponse */
+#listeChoix .btn.btn-correcte {
+    background-color: #e3f3e3;
+    border-color: var(--vert);
+    color: var(--vert);
+    font-weight: bold;
+}
+
+#listeChoix .btn.btn-fausse {
+    background-color: #f8e1e1;
+    border-color: var(--rouge);
+    color: var(--rouge);
+}

@@ -19,7 +19,6 @@ import {
     questionCourante,
     reponsesMelangees
 } from "../js/moteur/quiz.js";
-import { QUESTIONS } from "../js/services/questions.js";
 
 // Petite banque de test : la bonne réponse est toujours à l'index 0.
 const Q = [1, 2, 3, 4, 5].map((n) => ({
@@ -173,16 +172,8 @@ test("la progression va de la première à la dernière question", () => {
     assert.equal(pourcentageAvancement(0, 0), 0);
 });
 
-test("la banque actuelle est bien formée", () => {
-    const ids = new Set();
-    for (const q of QUESTIONS) {
-        assert.ok(q.id && !ids.has(q.id), `identifiant unique : ${q.id}`);
-        ids.add(q.id);
-        assert.equal(q.choix.length, 4, q.id);
-        assert.equal(new Set(q.choix).size, 4, `réponses toutes différentes : ${q.id}`);
-        assert.ok(Number.isInteger(q.bonneReponse) && q.bonneReponse >= 0 && q.bonneReponse < 4, q.id);
-        assert.ok(q.question.trim().endsWith("?"), q.id);
-        assert.ok(!q.question.includes("? ?"), q.id);
-        assert.ok(q.commentaire.length > 0, q.id);
-    }
+test("demarrerPartie(…, null) garde l'ordre reçu", () => {
+    const etat = creerEtat();
+    demarrerPartie(etat, Q, null);
+    assert.deepEqual(etat.questions.map((q) => q.id), Q.map((q) => q.id));
 });

@@ -13,6 +13,8 @@
     <script type="module" src="js/main.js"></script>
 </head>
 <body>
+    <div id="bandeauTest" class="bandeau-test cache" role="note"></div>
+
     <header>
         <img src="assets/images/logo.jpeg" alt="logo QuizGN">
     </header>
@@ -29,12 +31,16 @@
             <button id="btnCommencer" class="btn" type="button">
                 Commencer l'aventure
             </button>
+
+            <p id="messageAccueil" class="message-accueil cache" role="status"></p>
     
         </section>
     
     
         <!-- PAGE QUIZ -->
         <section id="quiz" class="cache">
+            <button id="btnSon" class="btn-son" type="button" aria-pressed="false">🔊 Son</button>
+
             <div id="zoneCauris" aria-label="Cauris restants"></div>
             <div id="zoneScore">
 

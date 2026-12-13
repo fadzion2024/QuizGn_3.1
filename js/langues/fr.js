@@ -18,6 +18,7 @@ export const TEXTES = Object.freeze({
     CHOISIR_REPONSE: "⚠️ Choisis une réponse avant de valider.",
     BONNE_REPONSE: "✅ Bonne réponse !",
     MAUVAISE_REPONSE: "❌ Mauvaise réponse.",
+    LE_SAVAIS_TU: "💡 Le savais-tu ?",
 
     NOUVEAU_NIVEAU: "Nouveau niveau !",
     FELICITATIONS: "Félicitations !",
@@ -29,6 +30,18 @@ export const TEXTES = Object.freeze({
     DEFAITE_TITRE: "Oups…",
     DEFAITE_TEXTE: "Tu as perdu tous tes cauris.",
     DEFAITE_MESSAGE: "L'aventure s'arrête ici… pour cette fois.",
+
+    CHARGEMENT: "Chargement des questions…",
+    ERREUR_CHARGEMENT: "Les questions n'ont pas pu être chargées. Vérifie ta connexion puis recharge la page.",
+    BANDEAU_TEST: "Version de test : certaines questions ne sont pas encore validées. Signale toute erreur !",
+    SIGNALER: "⚠️ Signaler une erreur",
+    SON_ACTIF: "🔊 Son",
+    SON_COUPE: "🔇 Son coupé",
+    messageSignalement: (q) =>
+        "QuizGN – Erreur signalée\n" +
+        `Question ${q.id} : ${q.question}\n` +
+        `Réponse du jeu : ${q.choix[q.bonneReponse]}\n` +
+        "Mon commentaire : ",
 
     LIBELLE_SCORE: "Score",
     LIBELLE_NIVEAU: "Niveau",
